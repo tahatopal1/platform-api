@@ -1,19 +1,13 @@
 import { Platform, StyleSheet, View } from "react-native";
 import Title from "./components/Title";
-import { ANDROID_PALETTE, IOS_PALETTE } from "./constants/constants";
+import { PALETTE } from "./constants/constants";
 import Colors from "./components/Colors";
 
 export default function App() {
-  // const colors = Platform.OS === "android" ? ANDROID_PALETTE : IOS_PALETTE;
-  const colors = Platform.select({
-    android: ANDROID_PALETTE,
-    ios: IOS_PALETTE,
-  });
-
   return (
     <View style={styles.container}>
       <Title titleTxt="Colors" />
-      <Colors colors={colors} />
+      <Colors colors={PALETTE} />
     </View>
   );
 }

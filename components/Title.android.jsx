@@ -1,4 +1,4 @@
-import { Platform, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 
 export default function Title({ titleTxt }) {
   return (
@@ -13,8 +13,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#e5e7eb",
     justifyContent: "center",
     borderRadius: 16,
-    padding: Platform.OS === "android" ? 34 : 32,
-    marginBottom: Platform.OS === "android" ? 64 : 58,
+    padding: 34,
+    marginBottom: 64,
     shadowColor: "black",
     shadowOffset: { width: 0, height: 4 },
     shadowRadius: 6,

@@ -1,4 +1,4 @@
-import { Platform, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 
 export default function Colors({ colors }) {
   return (
@@ -24,10 +24,10 @@ function ColorItem({ color, isLight }) {
 
 const styles = StyleSheet.create({
   colorsContainer: {
-    gap: Platform.OS === "android" ? 22 : 20,
+    gap: 20,
   },
   colorItem: {
-    padding: Platform.OS === "android" ? 34 : 32,
+    padding: 32,
     borderRadius: 20,
     shadowColor: "black",
     shadowOffset: { width: 0, height: 4 },
@@ -36,7 +36,7 @@ const styles = StyleSheet.create({
     elevation: 6,
   },
   colorItemText: {
-    fontSize: Platform.OS === "android" ? 26 : 24,
+    fontSize: 24,
     fontWeight: 600,
     textAlign: "center",
   },
